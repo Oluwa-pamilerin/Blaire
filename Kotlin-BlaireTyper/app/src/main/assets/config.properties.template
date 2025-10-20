@@ -1,0 +1,40 @@
+# Environment Configuration Template for Librobase Analytics
+# Copy this file to config.properties and fill in your actual values
+# DO NOT commit config.properties to version control
+
+# Firebase Configuration
+firebase.project.id=your-firebase-project-id
+firebase.api.key=your-firebase-api-key
+firebase.app.id=your-firebase-app-id
+firebase.storage.bucket=your-firebase-storage-bucket
+
+# Analytics Configuration
+analytics.enabled=true
+analytics.debug.mode=false
+analytics.session.timeout.minutes=30
+analytics.max.events.per.session=1000
+
+# Privacy Settings
+privacy.mask.sensitive.data=true
+privacy.exclude.login.screens=true
+privacy.data.retention.days=30
+privacy.anonymize.data=true
+
+# LogRocket Alternative Configuration (if using third-party service)
+# logrocket.app.id=your-logrocket-app-id
+# logrocket.enabled=false
+
+# Development Settings
+debug.analytics.logs=true
+development.mode=false
+
+# API Endpoints (if using custom analytics backend)
+# analytics.api.base.url=https://your-analytics-api.com
+# analytics.api.key=your-analytics-api-key
+
+# Feature Flags
+feature.session.replay=true
+feature.error.tracking=true
+feature.user.identification=true
+feature.navigation.tracking=true
+
